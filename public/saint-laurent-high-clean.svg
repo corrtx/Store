@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1500" viewBox="0 0 1200 1500" fill="none">
+  <rect width="1200" height="1500" fill="white"/>
+  <g filter="url(#shadow)">
+    <path d="M310 990L368 818L481 711H674L756 757L844 857L827 999L758 1088H508L405 1074L310 990Z" fill="#1D56D8"/>
+    <path d="M588 571H733L839 651L869 748L760 757L674 711H481L500 655L588 571Z" fill="#2263EA"/>
+    <path d="M845 863L892 879C928 891 955 922 964 959L972 990H827L845 863Z" fill="#D5BE90"/>
+    <path d="M307 986L292 1040C282 1073 287 1109 305 1138L325 1172H517L506 1087L405 1073L307 986Z" fill="#D7BF91"/>
+    <path d="M507 1087H757C802 1087 841 1054 850 1010L855 989H310L350 1060C381 1112 437 1144 497 1144H768" stroke="#C4AA7E" stroke-width="16" stroke-linecap="round"/>
+    <path d="M470 760L400 860L495 858L470 760Z" fill="#1647BB"/>
+    <path d="M470 760L666 770L742 833L714 931L615 999H491L425 951L400 860" fill="#2868F1"/>
+    <path d="M624 774L565 889L528 1018" stroke="#E9DECE" stroke-width="23" stroke-linecap="round"/>
+    <path d="M669 782L606 900L568 1033" stroke="#E9DECE" stroke-width="23" stroke-linecap="round"/>
+    <path d="M713 806L649 922L611 1046" stroke="#E9DECE" stroke-width="23" stroke-linecap="round"/>
+    <path d="M752 838L688 948L652 1050" stroke="#E9DECE" stroke-width="23" stroke-linecap="round"/>
+    <path d="M793 874L732 971L699 1054" stroke="#E9DECE" stroke-width="23" stroke-linecap="round"/>
+    <path d="M525 695H699" stroke="#1851D2" stroke-width="24" stroke-linecap="round"/>
+    <path d="M548 645H723" stroke="#1851D2" stroke-width="28" stroke-linecap="round"/>
+    <path d="M513 720L511 838" stroke="#1544B0" stroke-width="12" stroke-linecap="round"/>
+    <path d="M402 860L347 975" stroke="#1343AB" stroke-width="10" stroke-linecap="round"/>
+    <path d="M734 571L791 629L836 704" stroke="#1A52D3" stroke-width="12" stroke-linecap="round"/>
+    <path d="M538 774H728" stroke="#F5EEE4" stroke-width="8" stroke-linecap="round"/>
+    <path d="M527 819H752" stroke="#F5EEE4" stroke-width="8" stroke-linecap="round"/>
+    <path d="M516 866H771" stroke="#F5EEE4" stroke-width="8" stroke-linecap="round"/>
+    <path d="M503 915H785" stroke="#F5EEE4" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <defs>
+    <filter id="shadow" x="246" y="531" width="790" height="685" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity=".12"/>
+    </filter>
+  </defs>
+</svg>

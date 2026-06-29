@@ -1,0 +1,15 @@
+node_modules/
+.next/
+
+.codex/
+.agents/
+.playwright-mcp/
+outputs/
+work/
+
+*.log
+*.out.log
+*.err.log
+
+.DS_Store
+Thumbs.db
